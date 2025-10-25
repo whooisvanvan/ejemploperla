@@ -1,0 +1,54 @@
+{
+  "title": "Alimentación Saludable",
+  "author": "Victoria Flores (DOCENTE), Ivanna Luján (DOCENTE)",
+  "school": "UNIVERSIDAD DE SONORA (Caborca)",
+  "date": "10/10/25",
+  "areaCodes": [
+    "exp"
+  ],
+  "areas": {
+    "es": "Ciencias experimentales"
+  },
+  "levelCodes": [
+    "PRI"
+  ],
+  "levels": {
+    "es": "Primaria (6-12)"
+  },
+  "description": {
+    "es": "Actividad de refuerzo para el tema de \"Alimentación Saludable\""
+  },
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "cuadernillo.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 6,
+  "mediaFiles": 14,
+  "totalSize": 1733030,
+  "files": [
+    "animal.png",
+    "cereales2.png",
+    "cuadernillo.jclic",
+    "cuadernillo.jclic.js",
+    "favicon.ico",
+    "fondorayascolores-resized.jpg",
+    "frutasyverduras.png",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "leguminosas2.png",
+    "nutria2-removebg-preview.png",
+    "nutrition_clipart_transparent_background__nutrition_green__plant__vegetables__tomato_png_image_for_free_download-removebg-preview.png",
+    "plato_del_buen_comer.jpg",
+    "plato_del_buen_comer_-_esquemas_de_apoyo_-_grupo________________fecha__-_studocu-removebg-preview.png",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json"
+  ]
+}
